@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eSWe Smart</title>
+    <link rel="stylesheet" href="dash/stret.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style/liquid-glass.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-text">eSWe Smart</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#issues">Issues</a></li> 
+                <li><a href="login.php">Sign In</a></li>
+            </ul>
+            <div class="open" id="open-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <main id="about" class="hero-section">
+        <div class="hero-content">
+            <h1>eSWe<br>Smart</h1>
+            <p class="tagline">Teknologi untuk mengatur perangkat dengan website</p>
+            <p>Masuk untuk mengatur perangkat</p>
+            <form action="register.php">
+                <button class="sign-up-btn">SIGN UP</button>
+            </form>
+        </div>
+    </main>
+
+
+    <!-- ISSUES SECTION -->
+    <main id="issues" class="issues-container">
+        <h1>Issues & Roadmap</h1>
+        <p class="description">Berikut adalah daftar masalah dan rencana pengembangan produk kami.</p>
+
+        <div class="issues-list">
+            <div class="issue-card">
+                <div class="status on-hold">On Hold</div>
+                <h3>Masalah: Perangkat gagal terhubung kembali ke Wi-Fi</h3>
+                <p>Beberapa pengguna melaporkan bahwa perangkat tidak dapat terhubung kembali ke jaringan Wi-Fi setelah pemadaman listrik. Kami sedang menyelidiki penyebabnya.</p>
+                <div class="issue-meta">
+                    <span class="issue-id">#1234</span>
+                    <span class="issue-date">Dilaporkan: 20 Nov, 2025</span>
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <div class="status in-progress">In Progress</div>
+                <h3>Fitur: Integrasi dengan Google Home dan Alexa</h3>
+                <p>Meningkatkan reponsifitas tombol</p>
+                <div class="issue-meta">
+                    <span class="issue-id">#5678</span>
+                    <span class="issue-date">Direncakan: 25 Agt, 2025</span>
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <div class="status resolved">Resolved</div>
+                <h3>Bug: website terkadang tidak responsif</h3>
+                <p>Masalah yang menyebabkan website terkadang tidak responsif telah diperbaiki dalam pembaruan firmware terbaru (versi 3.2.1).</p>
+                <div class="issue-meta">
+                    <span class="issue-id">#9101</span>
+                    <span class="issue-date">Selesai:  8 Agt, 2025</span>
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <div class="status planned">Planned</div>
+                <h3>Fitur: penambahan voice dan lockdoor </h3>
+                <p>Kami merencanakan fitur voice yang mengontrol dengan suara dari website dan lockdoor otomatis.</p>
+                <div class="issue-meta">
+                    <span class="issue-id">#1122</span>
+                    <span class="issue-date">Direncakan: 15 Okt, 2025</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section id="why-choose-us" class="why-choose-section">
+   
+        <div class="choose-header">
+            <h2>Mengapa Memilih <span class="highlight">eSWe Smart</span>?</h2>
+            <p class="subtitle">Solusi rumah pintar yang dibuat khusus untuk kebutuhan keluarga Indonesia</p>
+        </div>
+        
+        <!-- Main Reasons -->
+        <div class="reasons-container">
+            <!-- Reason 1: Local Solution -->
+            <div class="reason-card main-reason">
+                <div class="reason-number">01</div>
+                <div class="reason-content">
+                    <div class="reason-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Solusi Lokal, Untuk Indonesia</h3>
+                    <p>Dikembangkan khusus untuk kondisi dan kebutuhan rumah di Indonesia dengan mempertimbangkan infrastruktur listrik, jaringan internet, dan iklim tropis.</p>
+                    <ul class="reason-benefits">
+                        <li><i class="fas fa-check-circle"></i> Kompatibel dengan listrik 220V 50Hz</li>
+                        <li><i class="fas fa-check-circle"></i> Optimized untuk jaringan Indonesia</li>
+                        <li><i class="fas fa-check-circle"></i> Support lokal 24/7</li>
+                    </ul>
+                </div>
+            </div>
+    
+            <!-- Reason Grid -->
+            <div class="reasons-grid">
+               
+                <div class="reason-card">
+                    <div class="reason-icon affordable">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3>Harga Terjangkau</h3>
+                    <p>Hemat hingga 40% dibandingkan solusi impor dengan kualitas yang setara. Biaya pemasangan dan maintenance yang transparan.</p>
+                    <div class="reason-stats">
+                        <div class="stat">
+                            <span class="stat-number">40%</span>
+                            <span class="stat-label">Lebih Hemat</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0%</span>
+                            <span class="stat-label">Biaya Tersembunyi</span>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Reason 3: Easy to Use -->
+                <div class="reason-card">
+                    <div class="reason-icon easy">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mudah Digunakan</h3>
+                    <p>Interface sederhana yang bisa digunakan oleh semua usia. Tidak perlu keahlian teknis khusus untuk mengoperasikan.</p>
+                    <div class="reason-features">
+                        <span class="feature-tag"><i class="fas fa-clock"></i> Setup 15 Menit</span>
+                        <span class="feature-tag"><i class="fas fa-book"></i> Tutorial Visual</span>
+                        <span class="feature-tag"><i class="fas fa-comments"></i> Bantuan Langsung</span>
+                    </div>
+                </div>
+    
+                <!-- Reason 4: Reliable -->
+                <div class="reason-card">
+                    <div class="reason-icon reliable">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Keandalan Tinggi</h3>
+                    <p>Sistem dengan uptime 99.9% dan backup power otomatis. Data tersimpan aman dengan enkripsi tingkat militer.</p>
+                    <div class="reliability-metrics">
+                        <div class="metric">
+                            <div class="metric-bar">
+                                <div class="metric-fill" style="width: 99.9%"></div>
+                            </div>
+                            <div class="metric-label">Uptime: 99.9%</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-bar">
+                                <div class="metric-fill" style="width: 100%"></div>
+                            </div>
+                            <div class="metric-label">Data Security: 100%</div>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Reason 5: Scalable -->
+                <div class="reason-card">
+                    <div class="reason-icon scalable">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                    <h3>Mudah Dikembangkan</h3>
+                    <p>Mulai dari 1 ruangan hingga seluruh rumah. Tambahkan perangkat kapan saja tanpa perlu mengganti sistem utama.</p>
+                    <div class="scalability-levels">
+                        <div class="level">
+                            <div class="level-dot active"></div>
+                            <span class="level-text">Basic - 1 Ruangan</span>
+                        </div>
+                        <div class="level">
+                            <div class="level-dot"></div>
+                            <span class="level-text">Standard - 3 Ruangan</span>
+                        </div>
+                        <div class="level">
+                            <div class="level-dot"></div>
+                            <span class="level-text">Premium - Seluruh Rumah</span>
+                        </div>
+                    </div>
+                </div>
+         
+    
+            </div>
+       <div class="carousel-indicators" id="indicators"></div>
+            <!-- CTA Section -->
+            <div class="choose-cta">
+                <div class="cta-content">
+                    <h3>Siap Transformasi Rumah Anda?</h3>
+                    <p>Bergabung dengan 500+ keluarga yang sudah merasakan kemudahan rumah pintar</p>
+                    <div class="cta-buttons">
+                        <a href="register.php" class="cta-btn primary">
+                            <i class="fas fa-rocket"></i> Mulai Sekarang
+                        </a>
+                        <a href="#contact" class="cta-btn secondary">
+                            <i class="fas fa-comments"></i> Konsultasi Gratis
+                        </a>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <!-- Top Section -->
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="footer-logo">eSWe Smart</span>
+                <div>
+                    <h3>eSWe Smart</h3>
+                    <p>Smart Home IoT Solutions</p>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#issues">Roadmap</a>
+                <a href="login.php">Login</a>
+                <a href="register.php">Register</a>
+            </div>
+            
+            <div class="footer-social">
+                <a href="https://www.instagram.com/smksw.tegalrejo/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.youtube.com/@smksyubbanulwathontegalrej2720" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Middle Section -->
+        <div class="footer-middle">
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span>Email</span>
+                        <p>tjkt.smksw@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span>Phone</span>
+                        <p>+62 (0293) 3149001</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span>Address</span>
+                        <p>SMK Syubbanul Wathon Tegalrejo</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-subscribe">
+                <h4>Get Updates</h4>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Bottom Section -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 eSWe Smart. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+   
+   <script src="dash/stret.js"></script>
+</body>
+</html>
